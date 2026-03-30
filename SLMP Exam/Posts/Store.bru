@@ -1,0 +1,27 @@
+meta {
+  name: Store
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{base_url}}/posts
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "title": "This is a test post",
+    "body": "This is a test content"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

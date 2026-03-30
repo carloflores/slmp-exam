@@ -1,0 +1,26 @@
+meta {
+  name: me
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{base_url}}/me
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+script:post-response {
+  let body = res.getBody();
+  // Assuming the token is in the response body as a "token" or "access_token" field
+  bru.setEnvVar("token", body.token);
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

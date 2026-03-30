@@ -1,0 +1,26 @@
+meta {
+  name: Delete
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{base_url}}/posts/1
+  body: none
+  auth: none
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "title": "This is a test update"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

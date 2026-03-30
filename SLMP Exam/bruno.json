@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "SLMP Exam",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

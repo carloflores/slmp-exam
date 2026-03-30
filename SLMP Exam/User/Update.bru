@@ -1,0 +1,26 @@
+meta {
+  name: Update
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{base_url}}/users/1
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "name": "Test Update Name"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
